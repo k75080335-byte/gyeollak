@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>결락 GYEOLLAK</title>
+<meta name="description" content="결락(GYEOLLAK) — 열쇠 구멍 너머 정원을 지나 분수 광장에서 음악·멤버·게임·굿즈로.">
+<meta name="theme-color" content="#14121a">
+<link rel="prefetch" href="garden.html">
+<style>
+@font-face{font-family:Pretendard;src:url(fonts/PretendardVariable.woff2) format("woff2");font-weight:100 900;font-display:block}
+:root{--sans:Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html,body{background:#14121a;color:#f3efe6;font-family:var(--sans);-webkit-font-smoothing:antialiased}
+#gl{position:fixed;inset:0;width:100%;height:100%;display:block}
+#track{height:1150vh}
+.ui{position:fixed;z-index:2;pointer-events:none}
+.brand{left:clamp(16px,3vw,36px);top:clamp(14px,2.6vw,30px);font:700 20px/1 var(--sans);letter-spacing:.02em;text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.brand small{display:block;margin-top:7px;font:600 10.5px/1 var(--sans);letter-spacing:.16em;opacity:.8}
+.cap{left:clamp(16px,3vw,36px);bottom:clamp(16px,3vw,34px);display:flex;align-items:baseline;gap:12px;text-shadow:0 1px 12px rgba(0,0,0,.45)}
+.cap b{font:600 11px/1 var(--sans);letter-spacing:.14em;opacity:.75;font-variant-numeric:tabular-nums}
+.cap span{font:600 16px/1.2 var(--sans)}
+.bar{right:clamp(16px,3vw,36px);top:50%;width:2px;height:120px;margin-top:-60px;background:rgba(255,255,255,.25);border-radius:2px;overflow:hidden}
+.bar i{display:block;width:100%;height:100%;background:#fff;transform-origin:0 0;transform:scaleY(0)}
+.hint{left:50%;bottom:clamp(18px,3vw,34px);transform:translateX(-50%);text-align:center;white-space:nowrap;font:600 13px/1 var(--sans);letter-spacing:.04em;opacity:.85;transition:opacity .6s;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.hint.off{opacity:0}
+.hint i{display:block;width:1px;height:34px;margin:10px auto 0;background:linear-gradient(#fff,transparent);animation:drop 1.8s ease-in-out infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.snd{right:clamp(14px,3vw,34px);bottom:clamp(14px,3vw,30px);pointer-events:auto;display:flex;align-items:center;gap:9px;padding:10px 15px 10px 12px;border:1px solid rgba(255,255,255,.45);border-radius:99px;background:rgba(30,26,40,.38);backdrop-filter:blur(8px);color:#fff;font:600 12px/1 var(--sans);letter-spacing:.02em;cursor:pointer}
+.snd:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.snd .eq{display:flex;align-items:flex-end;gap:2px;height:12px}
+.snd .eq b{width:2px;height:4px;background:#fff;border-radius:1px}
+.snd.on .eq b{animation:eq 1s ease-in-out infinite}.snd.on .eq b:nth-child(2){animation-delay:.2s}.snd.on .eq b:nth-child(3){animation-delay:.45s}
+@keyframes eq{0%,100%{height:3px}50%{height:12px}}
+@media (max-width:700px){.hint{bottom:84px;font-size:12px}.snd{padding:9px 13px 9px 11px;font-size:11px}.cap span{font-size:14px}}
+@media (prefers-reduced-motion:reduce){.hint i,.snd.on .eq b{animation:none}}
+.enter{right:clamp(14px,3vw,34px);bottom:clamp(14px,3vw,30px);transform:translateY(14px);pointer-events:none;opacity:0;transition:opacity .7s,transform .7s;display:flex;align-items:center;gap:10px;padding:14px 22px;border-radius:99px;background:rgba(255,250,242,.94);color:#1d1a24;font:700 15px/1 var(--sans);letter-spacing:.02em;text-decoration:none;box-shadow:0 10px 40px rgba(0,0,0,.3)}
+.enter.on{opacity:1;transform:none;pointer-events:auto}
+.snd{transition:opacity .5s}body.at-end .snd{opacity:0;pointer-events:none}
+.enter:focus-visible,.skip:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.skip{right:clamp(16px,3vw,36px);top:clamp(14px,2.6vw,30px);pointer-events:auto;color:#fff;opacity:.8;font:600 12px/1 var(--sans);letter-spacing:.06em;text-decoration:none;padding:8px 12px;border:1px solid rgba(255,255,255,.4);border-radius:99px;background:rgba(30,26,40,.3);backdrop-filter:blur(6px)}
+.skip:hover{opacity:1}
+@media (max-width:700px){.enter{font-size:14px;padding:13px 18px}}
+.load{position:fixed;inset:0;z-index:5;display:grid;place-items:center;background:#14121a;font:600 12px/1 var(--sans);letter-spacing:.2em;transition:opacity .8s}
+.load.off{opacity:0;pointer-events:none}
+/* v26 로딩: 큰 '결락' 글자 대신 — 열쇠구멍에 빗방울이 떨어져 물이 차오름 (정원은 실제 진행률, 인트로는 천천히 반복) */
+.khl{position:relative;display:flex;flex-direction:column;align-items:center;gap:16px;--p:.12;--c:#f3eef6}
+.khl svg{width:clamp(64px,9vh,92px);height:auto;overflow:visible}
+.khl-o{fill:none;stroke:var(--c);stroke-width:1.6;vector-effect:non-scaling-stroke;opacity:.85}
+.khl-lv{transform:translateY(calc(140px - 132px * var(--p)));transition:transform .6s cubic-bezier(.3,.7,.2,1)}
+.khl-w,.khl-w2{animation:khlw 2.4s linear infinite}
+.khl-w2{fill:#cfe6ff;opacity:.55;animation-duration:3.6s;animation-direction:reverse}
+@keyframes khlw{to{transform:translateX(50px)}}
+.khl-drop{position:absolute;left:50%;top:-34px;width:7px;height:10px;margin-left:-3.5px;background:var(--c);opacity:0;border-radius:50% 50% 50% 50% / 62% 62% 38% 38%;animation:khld 1.6s cubic-bezier(.55,0,.9,.5) infinite}
+@keyframes khld{0%{transform:translateY(0) scale(.6);opacity:0}15%{opacity:.7}70%{opacity:.7}100%{transform:translateY(calc(clamp(64px,9vh,92px) * 1.15)) scale(1);opacity:0}}
+.khl small{font:600 10px/1 var(--sans);letter-spacing:.42em;margin-right:-.42em;color:var(--c);opacity:.7}
+.khl-k{font:700 30px/1 var(--sans),Pretendard,sans-serif;fill:var(--c);opacity:.92}
+.khl-p{font:500 10px/1 var(--sans);font-style:normal;letter-spacing:.12em;color:var(--c);opacity:.5;font-variant-numeric:tabular-nums;min-height:10px}
+@media (prefers-reduced-motion:reduce){.khl-w,.khl-w2,.khl-drop{animation:none}}
+.load .khl{--p:.2}
+@property --p{syntax:'<number>';inherits:true;initial-value:.12}
+@keyframes khlfill{0%{--p:.15}50%{--p:.8}100%{--p:.15}}
+
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","lenis":"./vendor/lenis.mjs"}}</script>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="track"></div>
+<div class="ui brand">결<small>GYEOL</small></div>
+<div class="ui cap"><b id="code">00</b><span id="title">열쇠 구멍</span></div>
+<div class="ui bar"><i id="bar"></i></div>
+<div class="ui hint" id="hint">스크롤해서 열쇠 구멍 안으로<i></i></div>
+<button class="ui snd" id="snd" type="button" aria-pressed="false"><span class="eq"><b></b><b></b><b></b></span><span id="sndt">소리 켜기 · 첫눈이 오면 (오르골)</span></button>
+<a class="ui enter" id="enter" href="garden.html#hub">정원으로 들어가기 <span aria-hidden="true">→</span></a>
+<a class="ui skip" href="garden.html#hub">건너뛰기</a>
+<div class="load" id="load"><div class="khl" aria-hidden="true"><i class="khl-drop"></i><svg viewBox="0 0 100 140"><defs><clipPath id="khi"><path d="M50 6a34 34 0 0 1 20 61.5L82 136H18L30 67.5A34 34 0 0 1 50 6Z"/></clipPath><linearGradient id="khig" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe0ff"/><stop offset="1" stop-color="#f7c9dc"/></linearGradient></defs><g clip-path="url(#khi)"><g class="khl-lv"><path class="khl-w2" d="M-100 8 q12.5 -6 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 V160 H-100Z"/><path class="khl-w" fill="url(#khig)" d="M-100 6 q12.5 -7 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 V160 H-100Z"/></g></g><path class="khl-o" d="M50 6a34 34 0 0 1 20 61.5L82 136H18L30 67.5A34 34 0 0 1 50 6Z"/><text class="khl-k" x="50" y="52" text-anchor="middle">결</text></svg><small>GYEOL</small><em class="khl-p"></em></div></div>
+<script src="stroke.js"></script>
+<script src="loader.js"></script>
+<script type="module" src="main.js"></script>
+</body>
+</html>

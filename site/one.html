@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>결락 GYEOLLAK — Rewind</title>
+<link rel="stylesheet" href="one.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head><body>
+<nav class="nav"><a class="logo" href="#top">결락 <small>GYEOLLAK</small></a><div class="links"><a href="#members">MEMBERS</a><a href="#goods">GOODS</a><a href="#music">MUSIC</a><a href="#end">ENDING</a></div><a class="full" href="garden.html">정원으로 →</a></nav>
+<main>
+<section class="hero" id="top">
+  <img class="bg" src="img/hero_sky.webp" alt="결락 네 멤버">
+  <div class="shade"></div>
+  <div class="hero-in"><p class="eyebrow">1ST ALBUM · 장마의 잔향 <i>Echoes of the Monsoon</i></p>
+    <h1 class="big"><span>결</span><span>락</span></h1>
+    <p class="jp">巻き戻して、君が笑っていたあの季節まで</p>
+    <p class="lead">되감아 줘, 네가 웃던 그 계절까지 · <b>〈Rewind〉</b></p>
+    <div class="deck" id="deck"><div class="reels"><i></i><i></i></div>
+      <div class="dk-mid"><b id="dkT">Rewind</b><small id="dkS">1ST ALBUM · 06</small><div class="eq"><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="dk-btn"><button type="button" id="dkPrev" aria-label="이전 곡">⏮</button><button type="button" id="dkPlay" class="main" aria-label="재생">▶</button><button type="button" id="dkNext" aria-label="다음 곡">⏭</button></div>
+      <a class="dk-list" href="#music" aria-label="트랙 리스트">≡</a></div></div>
+  <canvas class="fog" id="fog" aria-hidden="true"></canvas><span class="hint" id="fogHint">손으로 문질러 보세요</span>
+  <div class="scroll">SCROLL</div>
+</section>
+
+<section class="members" id="members"><header class="sh"><small>02</small><h2>MEMBERS <i>メンバー</i></h2></header>
+  <div class="mtabs" id="mtabs"></div>
+  <div class="look" id="look">
+    <div class="stage"><img id="lookImg" alt=""><div class="pins" id="pins"></div><span class="floor"></span></div>
+    <div class="side"><span class="jpv" id="jpv"></span><div class="cnt" id="cnt"></div><h3 id="lookName"></h3><p class="fd" id="lookDesc"></p><ol class="items" id="items"></ol>
+      <div class="ward" id="ward"></div>
+      <dl class="meta" id="meta"></dl></div>
+  </div>
+</section>
+
+<section class="goods" id="goods"><header class="sh"><small>03</small><h2>GOODS <i>グッズ</i></h2><p>드래그해서 돌려 보세요</p></header><div class="g3d-host" id="g3d"></div></section>
+
+<section class="music" id="music"><header class="sh"><small>04</small><h2>MUSIC <i>音楽室</i></h2></header>
+  <div class="album"><div class="lp" id="lp"><img class="vinyl" src="assets/lp/vinyl_base.webp" alt=""><img class="label" id="lpl" src="assets/lp/label_campsis.webp" alt=""></div>
+    <ol class="tracks" id="tracks"></ol></div>
+</section>
+
+<section class="end" id="end"><picture><source media="(orientation:portrait)" srcset="assets/mo/e10.webp"><img class="sky" src="assets/pc/e10.webp" alt="연리지 내원"></picture><canvas class="swc" id="swc"></canvas>
+  <div class="credits"><p>결락 GYEOLLAK</p><p>문태준 · 하진우 · 채유성 · 채류현</p><p class="s">Produced by 슈 · 2026</p></div>
+</section>
+</main>
+<div class="player" id="player"><span></span><i><u></u></i><button type="button" aria-label="재생/정지">▶</button></div>
+<script src="data.js"></script><script src="looks.js"></script><script src="stroke.js"></script>
+<script type="module" src="one.js"></script>
+</body></html>

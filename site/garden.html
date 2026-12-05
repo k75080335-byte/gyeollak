@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>결락 GYEOLLAK</title>
+<meta name="description" content="결락(GYEOLLAK) — 비가 맺지 못한 것들. 정원을 지나 분수 광장에서 음악·멤버·게임·굿즈로.">
+<meta name="theme-color" content="#D7DDE3">
+<link rel="preload" href="fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" id="loader"><div class="khl" aria-hidden="true"><i class="khl-drop"></i><svg viewBox="0 0 100 140"><defs><clipPath id="khg"><path d="M50 6a34 34 0 0 1 20 61.5L82 136H18L30 67.5A34 34 0 0 1 50 6Z"/></clipPath><linearGradient id="khgg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe0ff"/><stop offset="1" stop-color="#f7c9dc"/></linearGradient></defs><g clip-path="url(#khg)"><g class="khl-lv"><path class="khl-w2" d="M-100 8 q12.5 -6 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 V160 H-100Z"/><path class="khl-w" fill="url(#khgg)" d="M-100 6 q12.5 -7 25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 t25 0 V160 H-100Z"/></g></g><path class="khl-o" d="M50 6a34 34 0 0 1 20 61.5L82 136H18L30 67.5A34 34 0 0 1 50 6Z"/><text class="khl-k" x="50" y="52" text-anchor="middle">결</text></svg><small>GYEOL</small><em class="khl-p"></em></div></div>
+<script src="stroke.js"></script>
+<script src="loader.js"></script>
+
+<header class="top">
+  <button class="mark" id="home" aria-label="처음으로"><b>결락</b><i>GYEOLLAK</i></button>
+  <nav id="nav" aria-label="공간"></nav>
+  <button class="snd" id="snd" aria-label="앨범 트랙 리스트"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 12.5V3.5l7-1.5v9"/><circle cx="4.5" cy="12.5" r="1.6"/><circle cx="11.5" cy="11" r="1.6"/></svg></button>
+</header>
+
+<div id="scroller"></div>
+<main class="stage" id="stage" aria-live="polite">
+  <div class="bridge" id="Bflash"></div>
+  <div class="bridge" id="Bring"></div>
+  <div class="bridge" id="Bframe"></div>
+  <div class="bridge" id="Bhand"><i></i></div>
+  <div class="bridge" id="Bscan"></div>
+  <div class="bridge" id="Bwater"></div>
+  <div class="bridge" id="Bcurtain"></div>
+  <div class="bridge" id="Bsky"></div>
+</main>
+
+<nav class="rail" id="rail" aria-label="장면"></nav>
+<div class="where" id="where"><b></b><span></span><em></em></div>
+<button class="pill ghost back" id="backBtn" type="button">← 돌아가기</button>
+<button class="pill endbtn" id="endBtn" type="button"></button>
+<div class="card" id="card"><b></b><span></span><em></em></div>
+<div class="hint" id="hint"><b>SCROLL</b><span>4인조 밴드 결락의 정원 — 열쇠구멍 너머로</span></div>
+<div class="toast" id="toast" role="status"></div>
+
+<div class="player" id="player"><span></span><i><u></u></i><button type="button" aria-label="재생/정지">▶</button></div>
+<button class="pill ghost listenx" id="listenx" type="button">감상 모드 끄기</button>
+
+<div class="panel" id="panel" role="dialog" aria-modal="true"><div class="sheet"><button class="x" type="button" aria-label="닫기">×</button><div class="in"></div></div></div>
+
+<script src="data.js"></script>
+<script src="lyrics.js"></script>
+<script src="looks.js"></script>
+<script src="chibi.js"></script>
+<script src="game.js"></script>
+<script src="claw.js"></script>
+<script src="island.js"></script>
+<script src="motion.js"></script>
+<script src="living.js"></script>
+<script src="rewind.js"></script>
+<script src="typo.js"></script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<script type="module" src="goods3d.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

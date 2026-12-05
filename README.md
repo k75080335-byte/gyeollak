@@ -5,6 +5,8 @@
 > 비가 맺지 못한 것들을 노래하는 4인조 가상 밴드, **결락(缺落)**.
 > 이 저장소는 결락의 **시네마틱 웹 전시관**과 타이틀곡 **〈Rewind〉 뮤직비디오**를 만들어 온 기록이야.
 
+**▶ 사이트 바로 보기: [k75080335-byte.github.io/gyeollak](https://k75080335-byte.github.io/gyeollak/)** · [한 장 버전](https://k75080335-byte.github.io/gyeollak/one.html) · [정원](https://k75080335-byte.github.io/gyeollak/garden.html)
+
 [English summary ↓](#english-summary)
 
 ---
@@ -86,6 +88,7 @@
 
 ```
 README.md
+site/                 결락 사이트 코드 전체 (index.html 열쇠구멍 인트로 · garden.html 정원 · one.html 한 장 페이지)
 docs/
   site-flow.md        사이트 동선·전환·공간 설계 (KO/EN)
   visual-language.md  비주얼 원칙·팔레트 (KO/EN)
@@ -136,8 +139,10 @@ This repository documents two things we have been building since November 2026:
 
 **Status (Dec 6, 2026):** site public launch target; motion pieces ① water-slide landing and ② spaceship-to-station are done (1080p, desktop 16:9 and mobile 9:16), ③ jelly carousel loop is in progress; the "Rewind" rough cut v1 has been analysed and v2 is planned.
 
+**Live site:** [k75080335-byte.github.io/gyeollak](https://k75080335-byte.github.io/gyeollak/) (the full site code is in [`site/`](site/); plain HTML/CSS/JS + three.js, no build step. Run locally with `cd site && python3 -m http.server`.)
+
 **Docs:** [Site flow](docs/site-flow.md) · [Visual language](docs/visual-language.md) · [Island game](docs/island-game.md) · [Rewind MV direction](docs/mv-rewind.md) · [Characters](characters/)
 
 **Credits:** created and directed by 혜리 (잉여정, X [@gimhyel61988465](https://x.com/gimhyel61988465)), built together with a crew of AI collaborators listed above.
 
-<sub>All characters, music and worldbuilding © 혜리. Images in this repository are downscaled previews.</sub>
+<sub>All characters, music and worldbuilding © 혜리. Third-party code and fonts: see [NOTICE.md](NOTICE.md).</sub>
