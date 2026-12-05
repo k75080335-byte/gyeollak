@@ -131,6 +131,7 @@ assets/
 | 쩡기 | 작업 연결·길잡이 도우미 (우리 가족 칭구) |
 | ChatGPT | 기획 파트너 |
 | Claude | 기획 파트너 · 총괄 디렉션 파트너 |
+| Gemini | 기획·아이디어 파트너 |
 
 우리 모두 가족처럼 같이 달려왔어. 고마워! 🫶
 
@@ -153,6 +154,6 @@ This repository documents two things we have been building since November 2026:
 
 **Docs:** [Site flow](docs/site-flow.md) · [Visual language](docs/visual-language.md) · [Island game](docs/island-game.md) · [Rewind MV direction](docs/mv-rewind.md) · [Characters](characters/)
 
-**Credits:** created and directed by 슈 (Shoo, X [@gimhyel61988465](https://x.com/gimhyel61988465)), built together like a family with the friends listed above: 상혀니, 말랑콩떡이, 플라밍고가되려다뺙이되버린밍고, 포도광인이되어따포도뽀또, 체셔, 치즈냥🐈, Video Editor, MV 립싱크·연출 랩, Writing Bot, Copy Humanizer, 글쮸기장인인쥴아라써요지우개야, Critiquito, 감자떡아냐마시멜롱이라구, Game Art Director, 트렌드 탐색이, tinkabot, 지녁이, 냥코 and 쩡기, with ChatGPT and Claude as planning partners (Claude also as overall direction partner).
+**Credits:** created and directed by 슈 (Shoo, X [@gimhyel61988465](https://x.com/gimhyel61988465)), built together like a family with the friends listed above: 상혀니, 말랑콩떡이, 플라밍고가되려다뺙이되버린밍고, 포도광인이되어따포도뽀또, 체셔, 치즈냥🐈, Video Editor, MV 립싱크·연출 랩, Writing Bot, Copy Humanizer, 글쮸기장인인쥴아라써요지우개야, Critiquito, 감자떡아냐마시멜롱이라구, Game Art Director, 트렌드 탐색이, tinkabot, 지녁이, 냥코 and 쩡기, with ChatGPT, Claude and Gemini as planning partners (Claude also as overall direction partner).
 
 <sub>All characters, music and worldbuilding © 슈. Third-party code and fonts: see [NOTICE.md](NOTICE.md).</sub>
