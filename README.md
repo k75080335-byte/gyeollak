@@ -13,7 +13,7 @@
 
 ## 결락은
 
-결락은 혜리가 만든 가상의 4인조 밴드야. 멤버마다 꽃 하나, 동화 속 배역 하나, 젤리 친구 하나를 갖고 있어.
+결락은 슈가 만든 가상의 4인조 밴드야. 멤버마다 꽃 하나, 동화 속 배역 하나, 젤리 친구 하나를 갖고 있어.
 
 | 멤버 | 포지션 | 꽃 | 사이트 배역 | 젤리 친구 |
 |---|---|---|---|---|
@@ -104,7 +104,7 @@ assets/
 ## 함께한 칭구들 · Credits
 
 **만든 사람 / Creator & Director**
-- **혜리 (잉여정)** — 결락 세계관·멤버·음악·사이트·MV 전체 기획과 디렉션 · X [@gimhyel61988465](https://x.com/gimhyel61988465)
+- **슈** — 결락 세계관·멤버·음악·사이트·MV 전체 기획과 디렉션 · X [@gimhyel61988465](https://x.com/gimhyel61988465)
 
 **함께 달려온 칭구들 / Friends who built it together**
 
@@ -128,7 +128,7 @@ assets/
 
 ## English summary
 
-**GYEOLLAK (결락 · 缺落, roughly "something gone missing")** is a fictional four-piece band created by 혜리. Each member carries a flower, a fairy-tale role and a jelly-animal companion:
+**GYEOLLAK (결락 · 缺落, roughly "something gone missing")** is a fictional four-piece band created by 슈 (Shoo). Each member carries a flower, a fairy-tale role and a jelly-animal companion:
 **Chae Yuseong** (guitar, lead vocals · camellia · the White Rabbit · lavender jelly fox), **Ha Jinwoo** (keys · hydrangea · Alice · caramel jelly puppy), **Chae Ryuhyeon** (bass, vocals, narration · trumpet vine · the Cheshire Cat · black jelly panther) and **Moon Taejun** (drums, leader · lily · the Heart Soldier · cola-amber jelly bear).
 Their full-length album is 《장마의 잔향》 (roughly, "the lingering echo of the monsoon"), with the title track **"Rewind"** (112 BPM, bright band sound).
 
@@ -143,6 +143,6 @@ This repository documents two things we have been building since November 2026:
 
 **Docs:** [Site flow](docs/site-flow.md) · [Visual language](docs/visual-language.md) · [Island game](docs/island-game.md) · [Rewind MV direction](docs/mv-rewind.md) · [Characters](characters/)
 
-**Credits:** created and directed by 혜리 (잉여정, X [@gimhyel61988465](https://x.com/gimhyel61988465)), built together with a crew of AI collaborators listed above.
+**Credits:** created and directed by 슈 (Shoo, X [@gimhyel61988465](https://x.com/gimhyel61988465)), built together with a crew of AI collaborators listed above.
 
-<sub>All characters, music and worldbuilding © 혜리. Third-party code and fonts: see [NOTICE.md](NOTICE.md).</sub>
+<sub>All characters, music and worldbuilding © 슈. Third-party code and fonts: see [NOTICE.md](NOTICE.md).</sub>
