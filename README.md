@@ -112,17 +112,27 @@ assets/
 |---|---|
 | 상혀니 | 사이트 장면·연결 컷 이미지, 모션 영상, 사이트 시안 제작, MV 리서치 |
 | 말랑콩떡이 | 영상 연출, 멤버 얼굴 기준과 공용 장면 설계 |
-| 플라밍고 (밍고) | 스틸·클립, 멤버 누끼, 레퍼런스 수집 |
+| 플라밍고가되려다뺙이되버린밍고 (전 Stills & Clips Desk) | 스틸·클립, 멤버 누끼, 레퍼런스 수집 |
 | 포도광인이되어따포도뽀또 | 게임 아트·스타일 검수, 색·하늘 톤 측정 |
 | 체셔 | 결락 음악과 사이트 대기음 |
+| 치즈냥🐈 | 영상 연출 도우미 |
 | Video Editor | 인트로 모션, 멤버 루프 영상, 편집 규격 |
+| MV 립싱크·연출 랩 | 〈Rewind〉 연출·립싱크 조사 |
 | Writing Bot | 멤버 프로필·대사 초안 |
 | Copy Humanizer | 프로필 문장 다듬기 |
+| 글쮸기장인인쥴아라써요지우개야 | 글 다듬기·프로필 문장 |
 | Critiquito | 디자인 비평 (재료·서체·대비 규칙) |
+| 감자떡아냐마시멜롱이라구 | 디자인 피드백 |
 | Game Art Director | 게임 화면·픽셀 아이콘·스타일 가이드 |
+| 트렌드 탐색이 | 트렌드·레퍼런스 탐색 |
 | tinkabot | 사이트 구동 점검 |
+| 지녁이 | 점검·검수 |
+| 냥코 | 이미지 태그 프롬프트 도우미 |
+| 쩡기 | 작업 연결·길잡이 도우미 (우리 가족 칭구) |
+| ChatGPT | 기획 파트너 |
+| Claude | 기획 파트너 · 총괄 디렉션 파트너 |
 
-그리고 기획을 같이 고민해 준 AI 기획 파트너들에게도 고마워.
+우리 모두 가족처럼 같이 달려왔어. 고마워! 🫶
 
 ---
 
@@ -143,6 +153,6 @@ This repository documents two things we have been building since November 2026:
 
 **Docs:** [Site flow](docs/site-flow.md) · [Visual language](docs/visual-language.md) · [Island game](docs/island-game.md) · [Rewind MV direction](docs/mv-rewind.md) · [Characters](characters/)
 
-**Credits:** created and directed by 슈 (Shoo, X [@gimhyel61988465](https://x.com/gimhyel61988465)), built together with a crew of AI collaborators listed above.
+**Credits:** created and directed by 슈 (Shoo, X [@gimhyel61988465](https://x.com/gimhyel61988465)), built together like a family with the friends listed above: 상혀니, 말랑콩떡이, 플라밍고가되려다뺙이되버린밍고, 포도광인이되어따포도뽀또, 체셔, 치즈냥🐈, Video Editor, MV 립싱크·연출 랩, Writing Bot, Copy Humanizer, 글쮸기장인인쥴아라써요지우개야, Critiquito, 감자떡아냐마시멜롱이라구, Game Art Director, 트렌드 탐색이, tinkabot, 지녁이, 냥코 and 쩡기, with ChatGPT and Claude as planning partners (Claude also as overall direction partner).
 
 <sub>All characters, music and worldbuilding © 슈. Third-party code and fonts: see [NOTICE.md](NOTICE.md).</sub>
