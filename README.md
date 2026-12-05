@@ -5,7 +5,7 @@
 > 비가 맺지 못한 것들을 노래하는 4인조 가상 밴드, **결락(缺落)**.
 > 이 저장소는 결락의 **시네마틱 웹 전시관**과 타이틀곡 **〈Rewind〉 뮤직비디오**를 만들어 온 기록이야.
 
-**▶ 사이트 바로 보기: [k75080335-byte.github.io/gyeollak](https://k75080335-byte.github.io/gyeollak/)** · [한 장 버전](https://k75080335-byte.github.io/gyeollak/one.html) · [정원](https://k75080335-byte.github.io/gyeollak/garden.html)
+**▶ 사이트 바로 보기: [k75080335-byte.github.io/gyeollak](https://k75080335-byte.github.io/gyeollak/)** · [한 장 버전](https://k75080335-byte.github.io/gyeollak/site/one.html) · [정원](https://k75080335-byte.github.io/gyeollak/site/garden.html)
 
 [English summary ↓](#english-summary)
 
